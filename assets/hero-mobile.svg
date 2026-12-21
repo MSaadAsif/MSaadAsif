@@ -127,7 +127,7 @@
 
     <circle cx="72" cy="310" r="5" fill="#0072F5"/>
     <text x="88" y="315" class="label muted">PUBLICATIONS</text>
-    <text id="metric-publications" x="72" y="363" class="metric-value ink">49</text>
+    <text id="metric-publications" x="72" y="363" class="metric-value ink">51</text>
 
     <circle cx="392" cy="310" r="5" fill="#45DEC5"/>
     <text x="408" y="315" class="label muted">CITATIONS</text>
